@@ -1,0 +1,107 @@
+body {
+    background-color: #c2f3fd;
+    font-family: Verdana;
+    margin: 40px;
+    color: #333;
+}
+
+h1 {
+    color: black;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+
+h2 {
+    color: #222;
+    margin-top: 100px;
+    margin-left: 170px;
+    font-weight: bold;
+    font-family: sans-serif;
+    font-size: 30px;
+
+}
+
+h4{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 100px;
+}
+h5 {
+
+    font-size: 30px;
+    text-align: center;
+}
+
+h3{
+    margin-left: 740px;
+    margin-top: 80px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+ul, li {
+
+    font-size: 25px;
+    font-style: none;
+    margin-left: 550px;
+    flex-wrap: wrap;
+    font-weight: bold;
+    display: flex;
+    gap: 30px;
+}
+
+ol, li {
+    font-size: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-top: 10px;
+    justify-content: left;
+    font-weight: bold;
+    margin-left: 5px;
+    font-style: none;
+
+}
+
+.mood-section {
+    display: flex;
+    justify-content: center; /* markazlash */
+    gap: 80px; /* rasmlar orasidagi katta bo'shliq */
+    margin-top: 20px;
+    flex-wrap: wrap; /* kichik ekranlarda pastga tushadi */
+    align-items: flex-start;
+}
+
+.mood-box {
+    text-align: center;
+}
+
+.mood-box img {
+    width: 600px; /* ikkisi ham bir xil kattalikda */
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid #aaa;
+    box-shadow: 0 0 12px rgba(0,0,0,0.25);
+    display: block;
+}
+
+
+.github a {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+h6 {
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+}
